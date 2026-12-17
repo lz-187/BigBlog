@@ -4,7 +4,7 @@ Application web de blog développée en PHP et JavaScript, permettant
 la publication d'articles, l'interaction entre utilisateurs et
 l'administration des contenus depuis une interface dédiée.
 
-Page d'accueil -> index3.php
+Page d'accueil -> public/index3.php
 
 ## Fonctionnalités
 
