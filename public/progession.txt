@@ -1,0 +1,9 @@
+tout est ok
+j'aimerais un système de console admin avec gestion des utilisateurs 
+mais bon sa on s'en fou je peux le faire plus tard, ça ne viendra pas modifier le blog.
+photo de profil
+
+attaque du CSS pour le rendu 
+
+
+

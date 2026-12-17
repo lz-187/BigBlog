@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+i{
+    color: rgb(255, 0, 0);
+}
+body{
+    color: rgb(255, 255, 255);
+    background: #e2c1a4;
+    /* background: #fbdcbc; */
+}
+section{
+    background-color: rgb(197, 179, 152);
+}
+#article{
+    background-color: rgb(214, 211, 183);
+}
+#category{
+    color:white;
+    background-color: rgb(255, 0, 0);
+}
+button#seemore{
+    color: white;
+    background-color: rgb(156, 135, 103);
+}
+button#seemore:hover{
+    background-color: rgb(130, 109, 72);
+}
+
+#nav1{
+    color: #c9ab91;
+    background: rgb(255, 255, 255);
+}
+#nav1 i{
+    color: #c9ab91;
+}
+nav{
+    background: rgb(255, 255, 255);
+}
+nav i{
+    color: #c9ab91;
+}
+nav a{
+    color: #c9ab91;
+}
+nav a:hover{
+    color: rgb(26, 26, 26);
+}
+nav button{
+    color: #c9ab91;
+}
+#mesOptions button i{
+    color:rgb(0, 0, 0);
+}
+#mesOptions a{
+    color: #c9ab91;
+}
+#mesOptions button{
+    color: #c9ab91;
+}
+#mesOptions button i{
+    color: #c9ab91;
+}
+#mesOptions{
+    background-color: rgb(255, 255, 255);
+}
+
+#themes{
+    background-color: rgba(255, 255, 255, 0.559);
+}
+
+/* #sa-title{
+    color: #444126 ;
+}
+#sa-caption{
+    color: #444126 ;
+} */
+
+#sa-title{
+    color: #ffffff;
+}
+#sa-caption{
+    color: #ffffff;
+}
+
+
+#commentLike textarea{
+    background-color: white;
+    border: 3px solid rgb(162, 162, 162);
+    color: #b79272;
+}
+
+#commentLike input{
+    color: white;
+    border:none;
+    background-color: #886f2e;
+    border: rgb(255, 255, 255) solid 2px;
+    transition: ease 0.6s;
+}
+#commentLike input:hover{
+    background-color: #000000;
+}
+#commentLike textarea::placeholder{
+    color: rgb(160, 160, 160);
+}
+
+#roleRequestButton{
+    font-family: 'Poppins';
+}
+
+@media screen and (max-width: 700px){
+    #mesOption a, #mesOptions button{
+        border: 1px solid #c9ab91;
+        border-radius: 10px;
+    }
+}
+
+#comment1 #comment{background-color: white;color:#c9ab91;}

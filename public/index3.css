@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+html{
+    scroll-behavior:auto;
+}
+body{
+    margin: 0px;
+}
+h1{
+    font-family: 'Roboto';
+}
+
+a{
+    cursor: pointer;
+}
+button{
+    cursor: pointer;
+}
+input{
+    cursor: pointer;
+}
+
+/** ====== INDEX2.PHP ====== **/
+i{
+    font-size: 25px;
+}
+#likeNbr{
+    font-size: 35px;
+    margin-left: 5px;
+}
+
+#authorPfp{
+    display:flex;
+    align-items: center;
+    justify-self: center;
+}
+
+#authorPfp img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+#author #date{
+    font-size: 12px;
+}
+
+#userh1{
+    font-family: 'Roboto';
+}
+
+#commentLike{
+    display:block;
+}
+
+#likeBtn i, #UnLikeBtn i{
+    font-size: 35px;
+}
+
+p #text{
+    font-size: 50px;
+    font-family: 'Noto Sans';
+}
+
+
+
+#text{
+    font-size: 18px;
+    font-family: 'Noto Sans';
+}
+
+main{
+    display:flex;
+}
+
+/* #haut{
+    
+} */
+
+section{
+    width: 100%;
+    margin-top: 150px;
+    gap: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#article{
+    width: 25%;
+    padding: 15px;
+    border-radius: 20px;
+    height: 450px;
+    text-align: center;
+}
+#article h1{
+    font-size: 25px;
+    text-align: left;
+}
+#image{
+    width: 95%;
+    aspect-ratio: 3 / 2;
+    border-radius: 10px;
+    padding: 0px;
+    margin-left : 0px;
+}
+#category{
+    border-radius: 2px;
+    text-align: center;
+    width: 60px;
+    padding: 5px;
+    margin: 10px;
+}
+button#seemore{
+    margin:0px;
+    padding: 8px 12px 8px 12px;
+    font-family: 'Poppins';
+    border-radius: 5px;
+    border:none;
+    transition: ease 0.6s;
+}
+#enBasPhoto{
+    text-align: center;
+}
+#author{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Montserrat';
+    font-size: 15px;
+}
+#contenu{
+    margin-left: 0%;
+}
+/* #article #caption{
+    margin-left: 1%;
+    width: 100%;
+}
+#article #enBasPhoto{
+    margin-left: 2%;
+}
+#commentArea{
+    margin-left: 3%;
+} */
+#comment1{
+    /* margin-right: 65%; */
+    /* margin-left: 20px; */
+    margin-top: 40px;
+    margin-bottom: 40px;
+    
+    justify-content: flex-start;
+    display:flex;
+    width: 100%;
+}
+#comment1 img{
+    width: 60px;
+    clip-path: inset(10px 30px 0px 0px);
+}
+#comment1 #comment{
+    font-size: 12px;
+    /* box-shadow: 15px 10px 20px rgb(236, 236, 236); */
+    border-radius: 0px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 500px;
+    font-family: 'Noto Sans';
+    word-break: break-all;
+    border-radius: 10px;
+}
+#comment1 p{
+    font-size: 10px;
+}
+#comment1 span{
+    margin:0px;
+    padding: 0px;
+}
+p{
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+}
+p #commentDate{
+    margin:0px;
+}
+h6 {
+    margin-block-start: 0em;
+    margin-block-end: 0em;
+}
+
+#sa-main{
+    display:block;
+    width: 100%;
+}
+#pfpform{
+    display:none;
+}
+
+#mesOptions{
+    top: 240px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    position: fixed;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+#mesOptions button:hover{
+    text-decoration: underline;
+}
+#mesOptions i{
+    font-size: 17px;
+}
+#mesOptions a{
+    text-decoration: none;
+}
+#mesOptions button{
+    font-size: 17px;
+    font-family: 'Poppins';
+    background: none;
+    border:none;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    align-self: center;
+}
+
+#themes{
+    justify-content: center;
+    top: 300px;
+    position: fixed;
+    gap: 10px;
+    padding:15px;
+}
+
+#themes button{
+    background: none;
+    border:none;
+}
+#themes img{
+    width: 50px;
+}
+
+#s-article{
+    margin-left: 8%;
+    margin-right: 8%;
+}
+#s-article img{
+    width: 75%;
+}
+#sa-title{
+    font-family: 'Montserrat';
+}
+#sa-caption{
+    font-family: 'Poppins';
+}
+
+#delBtn{
+    background-color: rgb(177, 0, 0);
+    color: white;
+    border:none;
+    padding: 8px;
+    font-size: 12px;
+    font-family: 'Poppins';
+    border-radius: 5px;
+    transition: ease 0.6s;
+    margin: 5px;
+}
+#updateBtn{
+    background-color: rgb(41, 56, 98);
+    color: white;
+    border:none;
+    padding: 8px;
+    font-size: 12px;
+    font-family: 'Poppins';
+    border-radius: 5px;
+    transition: ease 0.6s;
+    margin: 5px;
+}
+#delBtn:hover{
+    background-color: rgb(107, 0, 0);
+}
+#updateBtn:hover{
+    background-color: rgb(69, 79, 105);
+}
+
+p#likeNbr{
+    font-family: 'Poppins';
+}
+
+/** ===== THE ARTICLE ===== **/
+
+#t-article{
+    margin-left: 5%;
+    margin-right: 10%;
+    text-align: left;
+}
+
+#ta-title{
+    font-family: 'Poppins';
+    font-size: 30px;
+}
+
+#ta-image{
+    width: 75%;
+}
+
+#ta-caption{
+    font-family: 'Montserrat';
+    font-size: 18px;
+}
+
+/* #ta-structure{
+
+}
+
+#ta-text{
+    
+} */
+
+#ta-authorPfp{
+    display:flex;
+    align-items: center;
+    margin: 0px;
+}
+
+#ta-authorPfp img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    border: rgb(255, 255, 255) solid 3px;
+}
+
+#commentLike textarea{
+    resize: none;
+    border-radius: 15px;
+    width: 300px;
+    height: 50px;
+    font-size: 15px;
+    padding:10px;
+    font-family: 'Raleway';
+}
+
+
+#commentLike input{
+    padding: 5px 12px 5px 12px;
+    font-family: 'Montserrat';
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* #ta-enBasPhoto{
+
+} */
+
+
+#ta-authorPseudo{
+    font-family: 'Poppins';
+}
+
+#ta-date{
+    font-family: 'Poppins';
+    margin-left: 13px;
+}
+
+/*responsive*/
+
+@media screen and (max-width: 900px){
+    #article{
+        height: 400px;
+    }
+    #article h1{
+        font-size: 20px;
+        text-align: left;
+    }
+    #authorPfp img{
+        width: 40px;
+        height: 40px;
+        margin-right: 10px;
+    }
+    #author{
+        display: flex;
+        gap: 5px;
+        font-size: 12px;
+    }
+}
+@media screen and (max-width: 800px){
+    #article{
+        width: 40%;
+        height: 450px;
+    }
+    #article h1{
+        font-size: 20px;
+        text-align: left;
+    }
+    #authorPfp img{
+        width: 40px;
+        height: 40px;
+        margin-right: 10px;
+    }
+    #author{
+        display: flex;
+        gap: 5px;
+        font-size: 12px;
+    }
+}
+@media screen and (max-width: 700px){
+    /* body{
+        overflow-x:hidden;
+    } */
+    #t-article{
+        margin:0;
+    }
+    #ta-image{
+        width: 100%;
+    }
+    #noImage{
+        margin-left: 4%;
+        margin-right: 4%;
+    }
+    #ta-enBasPhoto{
+        margin-right: 4%;
+        margin-left: 4%;
+    }
+    #comment1 #comment{
+        width: 240px;
+    }
+    
+    #article{
+        height: 400px;
+    }
+    nav{
+        width: 100%;
+        justify-content: center;
+        margin-top: 100px;
+    }
+    nav a, nav button{
+        margin: 10px;
+        text-align: center;
+    }
+    #nav{
+        padding: 0px;
+        flex-direction: column;
+    }
+    #liens{
+        display:block;
+        text-align: center;
+        justify-content: center;
+    }
+    #mesOptions{
+        top: 360px;
+        flex-wrap: wrap;
+        flex-direction: row;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        position: fixed;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    #mesOptions i{
+        font-size: 15px;
+    }
+    #mesOptions button{
+        font-size: 15px;
+        font-family: 'Poppins';
+        background: none;
+        border:none;
+        align-items: center;
+        justify-content: center;
+        justify-self: center;
+        align-self: center;
+    }
+
+}
+@media screen and (max-width: 500px){
+    section{
+        flex-direction: column;
+    }
+    #category{
+        margin: 0px;
+        margin-top: 10px;
+    }
+    button#seemore{
+        font-size: 15px;
+        padding: 8px 15px 8px 15px;
+        margin: 20px;
+    }
+    #article{
+        width: 100%;
+        margin-left: 0%;
+        display:block;
+        padding: 0px;
+        border-radius: 0px;
+        height: 0px;
+        padding-bottom: 550px;
+    }
+    #article h1{
+        font-size: 30px;
+        text-align: left;
+        margin: 0;
+        margin-top: 20px;
+    }
+    #authorPfp img{
+        width: 50px;
+        height: 50px;
+        margin-right: 10px;
+    }
+    #author{
+        margin-top: 0px;
+        display: flex;
+        gap: 10px;
+        font-size: 15px;
+    }
+    #contenu{
+        margin-left: 4%;
+    }
+    #image{
+        width: 100%;
+        border-radius: 0px;
+    }
+    #article #caption{
+        margin-left: 0%;
+    }
+    #nav1 img{
+        width: 100px;
+        clip-path:ellipse(28% 40%);
+    }
+    #userh1{
+        margin-right: 30px;
+    }
+    #burger, #unShow{
+        margin-left: 30px;
+    }
+    #nav button{
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 400px){
+    #article{
+        padding-bottom: 500px;
+    }
+    #article h1{
+        font-size: 25px;
+    }
+}
